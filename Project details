@@ -1,0 +1,46 @@
+Project Details:
+
+
+Project Title:
+
+Simple Bill Calculator using Python
+
+2. Problem Statement:
+
+To design and develop a Simple Bill Calculator that accepts item price and quantity from the user, calculates the total amount, GST (18%), and displays the final bill amount.
+
+3. Objective:
+
+The objective of this project is to calculate the total bill amount by taking item price and quantity as input and displaying the total amount, GST, and final bill amount using basic arithmetic operations.
+
+4. Tools Used:
+
+Python IDLE
+Python Compiler
+
+5. Description:
+
+This project simulates a simple billing system.
+The user enters the item price and quantity.
+The system calculates the total cost of items.
+GST at 18% is applied to the total amount.
+The final payable bill amount is displayed to the user.
+
+6. Algorithm:
+
+Start
+Read item price
+Read quantity
+Calculate total amount = price × quantity
+Calculate GST = total amount × 18 / 100
+Calculate final bill amount = total amount + GST
+Display total amount, GST, and final bill amount
+Stop
+
+7. Result:
+
+The simple bill calculator correctly calculates the total amount, GST, and final bill amount based on the user input.
+
+8. Conclusion:
+
+This project shows how a simple bill calculator can be developed using Python concepts such as input handling, arithmetic operations, and output display.
